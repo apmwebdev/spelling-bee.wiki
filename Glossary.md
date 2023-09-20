@@ -3,6 +3,7 @@
   - The word is offensive or obscene
   - The word is slang or very informal
   - The word is a proper noun, acronym, contraction, or abbreviation
+
   The criteria above are subjective, and many words are in a gray area. The New York Times ultimately decides which words get included in the answer list and which don't.
 - **Found Words:** For a given attempt, the words (answers) that the user has correctly guessed.
 - **Guesses:** For a given attempt, the correct and incorrect guesses that the user has submitted. Some guess submissions are rejected as invalid when they are submitted and are not counted among the guesses (even the incorrect guesses), such as words that are too short or use invalid letters. Only guess submissions that could conceivably be answers are counted.
